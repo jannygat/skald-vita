@@ -1,0 +1,31 @@
+# === LEGAL: nunca subir recursos ni código del juego original ===
+juego_original/
+codigo_descompilado/
+assets_extraidos/
+datos_convertidos/
+# LiveArea con el arte del juego (tools/generar_livearea.py --del-juego)
+livearea_juego/
+
+# Herramientas de terceros descargadas (AssetRipper, etc.)
+herramientas_externas/
+
+# Builds
+build/
+build-*/
+*.vpk
+*.velf
+*.self
+eboot.bin
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Editores / SO
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+.DS_Store
+partidas/
